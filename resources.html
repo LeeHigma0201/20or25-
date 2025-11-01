@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free mental health resources, self-help tools, and educational content from Lennox Fields Clinical Mental Health Services.">
+    <title>Mental Health Resources - Lennox Fields</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .resources-hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-green) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .resources-hero h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .resource-category {
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .resource-category:nth-child(even) {
+            background: var(--light-gray);
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .resource-card {
+            background: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border-left: 4px solid var(--primary-blue);
+        }
+
+        .resource-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .resource-card ul {
+            margin: var(--spacing-sm) 0;
+        }
+
+        .crisis-box {
+            background: var(--error);
+            color: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            margin: var(--spacing-xl) auto;
+            max-width: 700px;
+        }
+
+        .crisis-box h2 {
+            color: var(--white);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .crisis-box a {
+            color: var(--white);
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .resources-hero h1 {
+                font-size: 2rem;
+            }
+
+            .resource-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Lennox Fields</h1>
+                    <p class="tagline">Clinical Mental Health Services</p>
+                </div>
+                <nav class="main-nav">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html" class="active">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html" class="cta-button-small">Schedule Free Consultation</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Resources Hero -->
+    <section class="resources-hero">
+        <div class="container">
+            <h1>Mental Health Resources</h1>
+            <p>Free tools, information, and support for your mental health journey</p>
+        </div>
+    </section>
+
+    <!-- Crisis Resources -->
+    <section style="background: var(--white); padding: var(--spacing-xl) 0;">
+        <div class="container">
+            <div class="crisis-box">
+                <h2>🆘 In Crisis? Get Help Now</h2>
+                <p style="font-size: 1.2rem; margin-bottom: var(--spacing-md);">
+                    <strong>988 Suicide & Crisis Lifeline</strong><br>
+                    Call or text <a href="tel:988">988</a><br>
+                    Available 24/7 • Free & Confidential
+                </p>
+                <p style="font-size: 1rem;">
+                    <strong>Crisis Text Line:</strong> Text HOME to <a href="sms:741741">741741</a><br>
+                    <strong>Emergency:</strong> Call <a href="tel:911">911</a> or go to your nearest ER
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Self-Help Tools -->
+    <section class="resource-category">
+        <div class="container">
+            <h2 style="color: var(--primary-blue); text-align: center; margin-bottom: var(--spacing-lg);">
+                Self-Help Tools & Techniques
+            </h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>🧘 Breathing Exercises</h3>
+                    <p><strong>4-7-8 Breathing for Anxiety:</strong></p>
+                    <ol>
+                        <li>Breathe in through your nose for 4 counts</li>
+                        <li>Hold your breath for 7 counts</li>
+                        <li>Exhale slowly through your mouth for 8 counts</li>
+                        <li>Repeat 4 times</li>
+                    </ol>
+                    <p>Use when feeling anxious, stressed, or having trouble sleeping.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>🧠 Grounding Technique (5-4-3-2-1)</h3>
+                    <p>Use your senses to ground yourself in the present:</p>
+                    <ul>
+                        <li><strong>5 things</strong> you can see</li>
+                        <li><strong>4 things</strong> you can touch</li>
+                        <li><strong>3 things</strong> you can hear</li>
+                        <li><strong>2 things</strong> you can smell</li>
+                        <li><strong>1 thing</strong> you can taste</li>
+                    </ul>
+                    <p>Helpful during panic attacks or dissociation.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>📝 Thought Record</h3>
+                    <p>Challenge anxious or negative thoughts:</p>
+                    <ol>
+                        <li>What's the situation?</li>
+                        <li>What thought am I having?</li>
+                        <li>What evidence supports this thought?</li>
+                        <li>What evidence contradicts it?</li>
+                        <li>What's a more balanced thought?</li>
+                    </ol>
+                    <p>A core CBT technique for managing anxiety and depression.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>😴 Sleep Hygiene Tips</h3>
+                    <ul>
+                        <li>Keep a consistent sleep schedule</li>
+                        <li>Create a relaxing bedtime routine</li>
+                        <li>Limit screens 1 hour before bed</li>
+                        <li>Keep bedroom cool, dark, and quiet</li>
+                        <li>Avoid caffeine after 2pm</li>
+                        <li>Get morning sunlight exposure</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>💪 Building Resilience</h3>
+                    <p>Small daily practices that build mental strength:</p>
+                    <ul>
+                        <li>Practice gratitude (list 3 things daily)</li>
+                        <li>Maintain social connections</li>
+                        <li>Set small, achievable goals</li>
+                        <li>Engage in physical activity</li>
+                        <li>Limit news/social media consumption</li>
+                        <li>Practice self-compassion</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>🎯 Values Clarification</h3>
+                    <p>What matters most to you? Consider these areas:</p>
+                    <ul>
+                        <li>Relationships & family</li>
+                        <li>Career & education</li>
+                        <li>Health & self-care</li>
+                        <li>Personal growth</li>
+                        <li>Community & contribution</li>
+                        <li>Recreation & fun</li>
+                    </ul>
+                    <p>Living according to your values reduces stress and increases fulfillment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Resources -->
+    <section class="resource-category" style="background: var(--white);">
+        <div class="container">
+            <h2 style="color: var(--primary-blue); text-align: center; margin-bottom: var(--spacing-lg);">
+                Understanding Mental Health
+            </h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>Signs You Might Benefit from Therapy</h3>
+                    <ul>
+                        <li>Feeling overwhelmed or stuck</li>
+                        <li>Difficulty managing emotions</li>
+                        <li>Relationship problems</li>
+                        <li>Major life transitions</li>
+                        <li>Sleep or appetite changes</li>
+                        <li>Decreased interest in activities</li>
+                        <li>Persistent worry or sadness</li>
+                        <li>Using substances to cope</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>What is Anxiety?</h3>
+                    <p>Anxiety is your body's natural response to stress, but when it becomes excessive or persistent, it can interfere with daily life.</p>
+                    <p><strong>Common types:</strong></p>
+                    <ul>
+                        <li>Generalized Anxiety Disorder (GAD)</li>
+                        <li>Panic Disorder</li>
+                        <li>Social Anxiety</li>
+                        <li>Specific Phobias</li>
+                        <li>OCD</li>
+                    </ul>
+                    <p><strong>Good news:</strong> Anxiety is highly treatable with therapy, especially CBT.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Understanding Depression</h3>
+                    <p>Depression is more than sadness - it's a medical condition affecting mood, energy, thinking, and physical health.</p>
+                    <p><strong>Common symptoms:</strong></p>
+                    <ul>
+                        <li>Persistent sadness or emptiness</li>
+                        <li>Loss of interest in activities</li>
+                        <li>Fatigue and low energy</li>
+                        <li>Difficulty concentrating</li>
+                        <li>Changes in sleep or appetite</li>
+                        <li>Feelings of worthlessness</li>
+                    </ul>
+                    <p><strong>Treatment works:</strong> Therapy, medication, or both can significantly improve depression.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>What to Expect in Therapy</h3>
+                    <p><strong>First session:</strong> Getting to know you, discussing goals, answering questions</p>
+                    <p><strong>Ongoing sessions:</strong> Working toward goals, learning skills, processing experiences</p>
+                    <p><strong>Your role:</strong> Be open, do between-session practice, give feedback</p>
+                    <p><strong>My role:</strong> Provide support, teach skills, guide the process</p>
+                    <p><strong>How long:</strong> Varies (8-20+ sessions depending on goals)</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Types of Therapy Explained</h3>
+                    <p><strong>CBT (Cognitive Behavioral Therapy):</strong> Focus on thoughts, behaviors, and emotions. Gold standard for anxiety and depression.</p>
+                    <p><strong>EMDR:</strong> Specialized treatment for trauma using bilateral stimulation to process memories.</p>
+                    <p><strong>DBT (Dialectical Behavior Therapy):</strong> Skills-focused approach for emotional regulation.</p>
+                    <p><strong>ACT (Acceptance & Commitment Therapy):</strong> Focus on values and psychological flexibility.</p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Self-Care Isn't Selfish</h3>
+                    <p>Taking care of your mental health benefits everyone around you.</p>
+                    <p><strong>Essential self-care areas:</strong></p>
+                    <ul>
+                        <li>Physical: Sleep, nutrition, exercise</li>
+                        <li>Emotional: Therapy, journaling, art</li>
+                        <li>Social: Quality time with loved ones</li>
+                        <li>Spiritual: Meditation, nature, meaning</li>
+                        <li>Practical: Boundaries, saying no, rest</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- National Resources -->
+    <section class="resource-category">
+        <div class="container">
+            <h2 style="color: var(--primary-blue); text-align: center; margin-bottom: var(--spacing-lg);">
+                National Mental Health Resources
+            </h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <h3>988 Suicide & Crisis Lifeline</h3>
+                    <p><strong>Call or text: 988</strong></p>
+                    <p>Free, confidential support 24/7 for people in distress, prevention and crisis resources.</p>
+                    <p><a href="https://988lifeline.org" target="_blank">988lifeline.org</a></p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Crisis Text Line</h3>
+                    <p><strong>Text HOME to 741741</strong></p>
+                    <p>Free 24/7 crisis support via text. Trained crisis counselors provide support and resources.</p>
+                    <p><a href="https://www.crisistextline.org" target="_blank">crisistextline.org</a></p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>NAMI (National Alliance on Mental Illness)</h3>
+                    <p><strong>Helpline: 1-800-950-NAMI (6264)</strong></p>
+                    <p>Education, support groups, advocacy, and resources for mental health conditions.</p>
+                    <p><a href="https://www.nami.org" target="_blank">nami.org</a></p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>SAMHSA National Helpline</h3>
+                    <p><strong>1-800-662-HELP (4357)</strong></p>
+                    <p>Free, confidential treatment referral and information service for mental health and substance use.</p>
+                    <p><a href="https://www.samhsa.gov" target="_blank">samhsa.gov</a></p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>The Trevor Project (LGBTQ+ Youth)</h3>
+                    <p><strong>1-866-488-7386</strong></p>
+                    <p>24/7 crisis support for LGBTQ+ young people. Also available via chat and text.</p>
+                    <p><a href="https://www.thetrevorproject.org" target="_blank">thetrevorproject.org</a></p>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Veterans Crisis Line</h3>
+                    <p><strong>Call 988, then press 1</strong></p>
+                    <p>Or text 838255. 24/7 confidential support for veterans and their families.</p>
+                    <p><a href="https://www.veteranscrisisline.net" target="_blank">veteranscrisisline.net</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2>Ready for Professional Support?</h2>
+                <p>These resources are helpful, but therapy provides personalized guidance and support.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="cta-button primary large">Schedule Free Consultation</a>
+                    <a href="tel:555-123-4567" class="cta-button secondary large">Call: (555) 123-4567</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lennox Fields</h3>
+                    <p>Clinical Mental Health Services</p>
+                    <p class="credentials">Licensed Clinical Social Worker (LCSW)</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: <a href="tel:555-123-4567">(555) 123-4567</a></p>
+                    <p>Email: <a href="mailto:info@lennoxfields.com">info@lennoxfields.com</a></p>
+                    <p>Hours: Mon-Fri 9am-7pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="privacy.html#hipaa">HIPAA Notice</a></li>
+                        <li><a href="contact.html#faq">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lennox Fields Clinical Mental Health Services. All rights reserved.</p>
+                <p class="disclaimer">This website does not provide crisis services. If you are in crisis, call 988 (Suicide & Crisis Lifeline) or go to your nearest emergency room.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

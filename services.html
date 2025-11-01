@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive mental health services including anxiety therapy, depression counseling, trauma treatment, and relationship counseling at Lennox Fields.">
+    <title>Services - Lennox Fields Mental Health</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .services-hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-green) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: var(--spacing-xxl) 0 var(--spacing-xl);
+        }
+
+        .services-hero h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .service-detail {
+            background: var(--white);
+            padding: var(--spacing-xxl) 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .service-detail:nth-child(even) {
+            background: var(--light-gray);
+        }
+
+        .service-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: var(--spacing-xl);
+            align-items: start;
+        }
+
+        .service-sidebar {
+            background: var(--sage-green);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            color: var(--white);
+            position: sticky;
+            top: 100px;
+        }
+
+        .service-sidebar h3 {
+            color: var(--white);
+            font-size: 1.3rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .service-sidebar ul {
+            list-style: none;
+        }
+
+        .service-sidebar li {
+            padding: var(--spacing-xs) 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .service-sidebar li:before {
+            content: "✓ ";
+            font-weight: bold;
+            margin-right: var(--spacing-xs);
+        }
+
+        .service-main h2 {
+            color: var(--primary-blue);
+            font-size: 2rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .service-main h3 {
+            color: var(--text-dark);
+            font-size: 1.4rem;
+            margin-top: var(--spacing-lg);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .symptoms-list,
+        .approaches-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            margin: var(--spacing-md) 0;
+        }
+
+        .symptom-item,
+        .approach-item {
+            background: var(--light-gray);
+            padding: var(--spacing-sm);
+            border-radius: var(--radius-sm);
+            border-left: 3px solid var(--primary-blue);
+        }
+
+        .cta-box {
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .cta-box h3 {
+            color: var(--white);
+            margin-bottom: var(--spacing-md);
+        }
+
+        @media (max-width: 768px) {
+            .service-content {
+                grid-template-columns: 1fr;
+            }
+
+            .service-sidebar {
+                position: static;
+            }
+
+            .services-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Lennox Fields</h1>
+                    <p class="tagline">Clinical Mental Health Services</p>
+                </div>
+                <nav class="main-nav">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html" class="active">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html" class="cta-button-small">Schedule Free Consultation</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Evidence-based therapy tailored to your unique needs and goals</p>
+        </div>
+    </section>
+
+    <!-- Anxiety Therapy -->
+    <section id="anxiety" class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-sidebar">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>Evidence-based treatment</li>
+                        <li>8-12 sessions typical</li>
+                        <li>Practical coping skills</li>
+                        <li>Lasting results</li>
+                        <li>In-person & online</li>
+                    </ul>
+                </div>
+                <div class="service-main">
+                    <h2>🧠 Anxiety Therapy</h2>
+                    <p>Anxiety doesn't have to control your life. Whether you're dealing with constant worry, panic attacks, social anxiety, or specific fears, therapy can help you regain control and find peace.</p>
+
+                    <h3>Common Symptoms We Address</h3>
+                    <div class="symptoms-list">
+                        <div class="symptom-item">Persistent worry or fear</div>
+                        <div class="symptom-item">Panic attacks</div>
+                        <div class="symptom-item">Racing thoughts</div>
+                        <div class="symptom-item">Physical tension</div>
+                        <div class="symptom-item">Sleep problems</div>
+                        <div class="symptom-item">Avoidance behaviors</div>
+                    </div>
+
+                    <h3>Our Approach</h3>
+                    <p>We use Cognitive Behavioral Therapy (CBT), the gold-standard treatment for anxiety. You'll learn to:</p>
+                    <ul>
+                        <li>Identify and challenge anxious thoughts</li>
+                        <li>Practice relaxation and breathing techniques</li>
+                        <li>Face fears gradually in a safe environment</li>
+                        <li>Develop healthy coping strategies</li>
+                        <li>Build long-term resilience</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>Ready to Feel Calmer?</h3>
+                        <p>Most clients see improvement within the first few sessions.</p>
+                        <a href="contact.html" class="cta-button secondary">Schedule Free Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depression Counseling -->
+    <section id="depression" class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-sidebar">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>Proven effective treatment</li>
+                        <li>12-16 sessions typical</li>
+                        <li>Collaborative approach</li>
+                        <li>Focus on wellness</li>
+                        <li>Flexible scheduling</li>
+                    </ul>
+                </div>
+                <div class="service-main">
+                    <h2>💙 Depression Counseling</h2>
+                    <p>Depression is more than just feeling sad. It affects your energy, motivation, relationships, and ability to enjoy life. You don't have to struggle alone - effective treatment can help you feel like yourself again.</p>
+
+                    <h3>Signs You Might Benefit</h3>
+                    <div class="symptoms-list">
+                        <div class="symptom-item">Persistent sadness or emptiness</div>
+                        <div class="symptom-item">Loss of interest in activities</div>
+                        <div class="symptom-item">Low energy or fatigue</div>
+                        <div class="symptom-item">Difficulty concentrating</div>
+                        <div class="symptom-item">Changes in sleep or appetite</div>
+                        <div class="symptom-item">Feelings of worthlessness</div>
+                    </div>
+
+                    <h3>How We Help</h3>
+                    <p>Using evidence-based approaches including Cognitive Behavioral Therapy (CBT) and behavioral activation, we work together to:</p>
+                    <ul>
+                        <li>Understand the root causes of your depression</li>
+                        <li>Challenge negative thought patterns</li>
+                        <li>Increase meaningful activities and connections</li>
+                        <li>Develop healthy routines and self-care practices</li>
+                        <li>Build skills to prevent future episodes</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>You Deserve to Feel Better</h3>
+                        <p>Take the first step toward healing today.</p>
+                        <a href="contact.html" class="cta-button secondary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trauma & PTSD -->
+    <section id="trauma" class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-sidebar">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>Trauma-informed care</li>
+                        <li>EMDR certified</li>
+                        <li>Safe, compassionate space</li>
+                        <li>Evidence-based methods</li>
+                        <li>Your pace, your healing</li>
+                    </ul>
+                </div>
+                <div class="service-main">
+                    <h2>🌱 Trauma & PTSD Treatment</h2>
+                    <p>Traumatic experiences can have lasting effects, but healing is possible. We provide specialized trauma treatment using proven approaches that help you process difficult experiences and reclaim your life.</p>
+
+                    <h3>What We Treat</h3>
+                    <div class="symptoms-list">
+                        <div class="symptom-item">Post-Traumatic Stress Disorder</div>
+                        <div class="symptom-item">Complex trauma</div>
+                        <div class="symptom-item">Childhood trauma</div>
+                        <div class="symptom-item">Acute trauma reactions</div>
+                        <div class="symptom-item">Traumatic grief</div>
+                        <div class="symptom-item">Intrusive memories</div>
+                    </div>
+
+                    <h3>Evidence-Based Treatments</h3>
+                    <div class="approaches-list">
+                        <div class="approach-item">
+                            <strong>EMDR</strong><br>
+                            Eye Movement Desensitization and Reprocessing helps process traumatic memories
+                        </div>
+                        <div class="approach-item">
+                            <strong>Trauma-Focused CBT</strong><br>
+                            Cognitive behavioral approaches specifically designed for trauma
+                        </div>
+                        <div class="approach-item">
+                            <strong>Somatic Therapy</strong><br>
+                            Address trauma stored in the body
+                        </div>
+                    </div>
+
+                    <h3>What to Expect</h3>
+                    <p>Trauma therapy is a gradual process. We'll work at your pace to:</p>
+                    <ul>
+                        <li>Establish safety and coping skills first</li>
+                        <li>Process traumatic memories when you're ready</li>
+                        <li>Reduce symptoms like flashbacks and nightmares</li>
+                        <li>Rebuild a sense of safety and control</li>
+                        <li>Move toward post-traumatic growth</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>Healing Is Possible</h3>
+                        <p>Take the brave step toward recovery.</p>
+                        <a href="contact.html" class="cta-button secondary">Schedule Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Relationship Issues -->
+    <section id="relationships" class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-sidebar">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>Individual or couples</li>
+                        <li>Communication focused</li>
+                        <li>Practical strategies</li>
+                        <li>All relationships welcome</li>
+                        <li>Confidential & non-judgmental</li>
+                    </ul>
+                </div>
+                <div class="service-main">
+                    <h2>🤝 Relationship Counseling</h2>
+                    <p>Healthy relationships require effort, communication, and sometimes professional support. Whether you're working on your relationship or navigating challenges on your own, therapy can help.</p>
+
+                    <h3>Common Challenges</h3>
+                    <div class="symptoms-list">
+                        <div class="symptom-item">Communication problems</div>
+                        <div class="symptom-item">Conflict and arguments</div>
+                        <div class="symptom-item">Trust issues</div>
+                        <div class="symptom-item">Intimacy concerns</div>
+                        <div class="symptom-item">Life transitions</div>
+                        <div class="symptom-item">Considering separation</div>
+                    </div>
+
+                    <h3>How We Help</h3>
+                    <ul>
+                        <li>Improve communication and listening skills</li>
+                        <li>Resolve conflicts constructively</li>
+                        <li>Rebuild trust and connection</li>
+                        <li>Set healthy boundaries</li>
+                        <li>Navigate major decisions together</li>
+                        <li>Strengthen emotional intimacy</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>Strengthen Your Connections</h3>
+                        <p>Better relationships start with better communication.</p>
+                        <a href="contact.html" class="cta-button secondary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Life Transitions -->
+    <section id="transitions" class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-sidebar">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>Short or long-term</li>
+                        <li>Goal-focused approach</li>
+                        <li>Supportive guidance</li>
+                        <li>Practical strategies</li>
+                        <li>Build resilience</li>
+                    </ul>
+                </div>
+                <div class="service-main">
+                    <h2>🔄 Life Transitions Support</h2>
+                    <p>Major life changes - even positive ones - can be overwhelming. Whether you're navigating a career shift, relationship change, relocation, identity exploration, or other transition, therapy provides support and clarity.</p>
+
+                    <h3>Transitions We Support</h3>
+                    <div class="symptoms-list">
+                        <div class="symptom-item">Career changes</div>
+                        <div class="symptom-item">Relationship transitions</div>
+                        <div class="symptom-item">Moving or relocation</div>
+                        <div class="symptom-item">Identity exploration</div>
+                        <div class="symptom-item">Empty nest</div>
+                        <div class="symptom-item">Retirement</div>
+                        <div class="symptom-item">Loss and grief</div>
+                        <div class="symptom-item">Becoming a parent</div>
+                    </div>
+
+                    <h3>Our Approach</h3>
+                    <ul>
+                        <li>Process emotions related to change</li>
+                        <li>Clarify values and goals</li>
+                        <li>Develop coping strategies</li>
+                        <li>Build confidence in decision-making</li>
+                        <li>Create action plans for moving forward</li>
+                        <li>Find meaning in transitions</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>Navigate Change with Confidence</h3>
+                        <p>Get support during life's transitions.</p>
+                        <a href="contact.html" class="cta-button secondary">Schedule Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Therapy -->
+    <section id="online" class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-sidebar">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>Same quality as in-person</li>
+                        <li>HIPAA-compliant platform</li>
+                        <li>Flexible scheduling</li>
+                        <li>Private & convenient</li>
+                        <li>All services available</li>
+                    </ul>
+                </div>
+                <div class="service-main">
+                    <h2>💻 Online Therapy (Telehealth)</h2>
+                    <p>Online therapy provides the same professional, effective treatment as in-person sessions - from the comfort and privacy of your own space. Perfect for busy schedules, mobility challenges, or preference for virtual care.</p>
+
+                    <h3>Benefits of Online Therapy</h3>
+                    <div class="symptoms-list">
+                        <div class="symptom-item">Convenience - no commute</div>
+                        <div class="symptom-item">Flexible scheduling</div>
+                        <div class="symptom-item">Privacy and comfort</div>
+                        <div class="symptom-item">Access from anywhere</div>
+                        <div class="symptom-item">Same effectiveness</div>
+                        <div class="symptom-item">Reduced barriers</div>
+                    </div>
+
+                    <h3>How It Works</h3>
+                    <ul>
+                        <li><strong>Book Your Session:</strong> Schedule online 24/7 at a time that works for you</li>
+                        <li><strong>Receive Secure Link:</strong> Get a HIPAA-compliant video link via email</li>
+                        <li><strong>Join From Anywhere:</strong> Connect from your phone, tablet, or computer</li>
+                        <li><strong>Start Therapy:</strong> Your session is just like in-person, but virtual</li>
+                    </ul>
+
+                    <h3>Technology Requirements</h3>
+                    <p>All you need is:</p>
+                    <ul>
+                        <li>A device with camera and microphone (phone, tablet, or computer)</li>
+                        <li>Stable internet connection</li>
+                        <li>Private, quiet space for your session</li>
+                        <li>No special software to download</li>
+                    </ul>
+
+                    <div class="cta-box">
+                        <h3>Try Online Therapy</h3>
+                        <p>Convenient, effective, and completely confidential.</p>
+                        <a href="contact.html" class="cta-button secondary">Book Online Session</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Schedule a free consultation to discuss which service is right for you.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="cta-button primary large">Schedule Free Consultation</a>
+                    <a href="tel:555-123-4567" class="cta-button secondary large">Call: (555) 123-4567</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lennox Fields</h3>
+                    <p>Clinical Mental Health Services</p>
+                    <p class="credentials">Licensed Clinical Social Worker (LCSW)</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: <a href="tel:555-123-4567">(555) 123-4567</a></p>
+                    <p>Email: <a href="mailto:info@lennoxfields.com">info@lennoxfields.com</a></p>
+                    <p>Hours: Mon-Fri 9am-7pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="privacy.html#hipaa">HIPAA Notice</a></li>
+                        <li><a href="contact.html#faq">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lennox Fields Clinical Mental Health Services. All rights reserved.</p>
+                <p class="disclaimer">This website does not provide crisis services. If you are in crisis, call 988 (Suicide & Crisis Lifeline) or go to your nearest emergency room.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

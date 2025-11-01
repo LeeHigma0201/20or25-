@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Lennox Fields to schedule a free consultation. Online booking available 24/7. Currently accepting new clients.">
+    <title>Contact & Schedule - Lennox Fields Mental Health</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-green) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: var(--spacing-xl) 0;
+        }
+
+        .contact-hero h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-xxl);
+        }
+
+        .contact-info-box {
+            background: var(--light-gray);
+            padding: var(--spacing-xl);
+            border-radius: var(--radius-lg);
+        }
+
+        .contact-info-box h2 {
+            color: var(--primary-blue);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: start;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            margin-right: var(--spacing-md);
+        }
+
+        .contact-details h3 {
+            color: var(--text-dark);
+            margin-bottom: var(--spacing-xs);
+            font-size: 1.2rem;
+        }
+
+        .contact-details p {
+            margin: 0;
+            color: var(--text-gray);
+        }
+
+        .contact-details a {
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        .insurance-list {
+            background: var(--white);
+            padding: var(--spacing-md);
+            border-radius: var(--radius-md);
+            margin-top: var(--spacing-md);
+        }
+
+        .insurance-list h4 {
+            color: var(--primary-blue);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .insurance-list ul {
+            list-style: none;
+        }
+
+        .insurance-list li:before {
+            content: "✓ ";
+            color: var(--success);
+            font-weight: bold;
+            margin-right: var(--spacing-xs);
+        }
+
+        .faq-section-detailed {
+            background: var(--white);
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .faq-accordion {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item-detailed {
+            background: var(--light-gray);
+            margin-bottom: var(--spacing-md);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: var(--spacing-md) var(--spacing-lg);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: var(--medium-gray);
+        }
+
+        .faq-answer {
+            padding: 0 var(--spacing-lg) var(--spacing-md);
+            color: var(--text-gray);
+            line-height: 1.7;
+        }
+
+        .faq-answer ul {
+            margin: var(--spacing-sm) 0;
+            padding-left: var(--spacing-lg);
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Lennox Fields</h1>
+                    <p class="tagline">Clinical Mental Health Services</p>
+                </div>
+                <nav class="main-nav">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                        <li><a href="#contact-form" class="cta-button-small">Schedule Free Consultation</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>Currently accepting new clients • Free 15-minute consultation available</p>
+        </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section style="background: var(--white); padding: var(--spacing-xxl) 0;">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h2 id="contact-form" style="color: var(--primary-blue); margin-bottom: var(--spacing-lg);">Schedule Your Free Consultation</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <p class="form-note">We'll send appointment confirmations to this email</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                            <p class="form-note">Optional, but helpful for appointment reminders</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">What brings you to therapy?</label>
+                            <select id="service" name="service">
+                                <option value="">Select a topic (optional)</option>
+                                <option value="anxiety">Anxiety</option>
+                                <option value="depression">Depression</option>
+                                <option value="trauma">Trauma or PTSD</option>
+                                <option value="relationships">Relationship Issues</option>
+                                <option value="transitions">Life Transitions</option>
+                                <option value="other">Other / Not Sure</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Additional Information</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about what you're looking for (optional)"></textarea>
+                            <p class="form-note">Note: Please don't include sensitive health information in this form</p>
+                        </div>
+
+                        <button type="submit">Submit Request</button>
+
+                        <p style="font-size: 0.9rem; color: var(--text-gray); margin-top: var(--spacing-md); font-style: italic;">
+                            By submitting this form, you agree to our <a href="privacy.html">Privacy Policy</a>.
+                            We typically respond within 24 hours during business days.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-box">
+                    <h2>Contact Information</h2>
+
+                    <div class="contact-method">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p><a href="tel:555-123-4567">(555) 123-4567</a></p>
+                            <p style="font-size: 0.9rem;">Mon-Fri: 9:00 AM - 7:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@lennoxfields.com">info@lennoxfields.com</a></p>
+                            <p style="font-size: 0.9rem;">We respond within 24 hours</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>123 Main Street, Suite 200</p>
+                            <p>Your City, ST 12345</p>
+                            <p style="font-size: 0.9rem; margin-top: var(--spacing-xs);">
+                                In-person and online sessions available
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="insurance-list">
+                        <h4>Insurance Accepted</h4>
+                        <ul>
+                            <li>Blue Cross Blue Shield</li>
+                            <li>Aetna</li>
+                            <li>Cigna</li>
+                            <li>UnitedHealthcare</li>
+                            <li>Medicare</li>
+                        </ul>
+                        <p style="margin-top: var(--spacing-md); font-size: 0.95rem;">
+                            <strong>Self-Pay Option:</strong> $120-150 per session<br>
+                            <strong>Sliding Scale:</strong> Limited spots available
+                        </p>
+                    </div>
+
+                    <div style="background: var(--accent-warm); color: var(--white); padding: var(--spacing-md); border-radius: var(--radius-md); margin-top: var(--spacing-md);">
+                        <h4 style="color: var(--white); margin-bottom: var(--spacing-xs);">Crisis Resources</h4>
+                        <p style="font-size: 0.9rem; margin: 0;">
+                            <strong>988 Suicide & Crisis Lifeline</strong><br>
+                            Call or text 988<br>
+                            Available 24/7
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed FAQ -->
+    <section id="faq" class="faq-section-detailed">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary-blue); font-size: 2.2rem; margin-bottom: var(--spacing-xl);">
+                Frequently Asked Questions
+            </h2>
+
+            <div class="faq-accordion">
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>What happens in the first session?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The first session is a conversation, not treatment. We'll discuss:</p>
+                        <ul>
+                            <li>What brought you to therapy and your current concerns</li>
+                            <li>Your history and background (only what's relevant)</li>
+                            <li>Your goals for therapy</li>
+                            <li>How therapy works and what to expect</li>
+                            <li>Logistics like scheduling, fees, and confidentiality</li>
+                        </ul>
+                        <p>This is also your chance to ask questions and see if we're a good fit. There's no pressure or commitment.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>How much does therapy cost?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>With Insurance:</strong> Your copay will depend on your specific plan, typically $20-50 per session. We'll verify your benefits before your first appointment.</p>
+                        <p><strong>Self-Pay:</strong> $120-150 per 50-minute session, paid at time of service.</p>
+                        <p><strong>Sliding Scale:</strong> Limited reduced-fee spots available for those experiencing financial hardship. Please ask during your consultation.</p>
+                        <p>Payment accepted: Credit/debit cards, HSA/FSA cards, checks, or cash.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>Do you accept my insurance?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept most major insurance plans including:</p>
+                        <ul>
+                            <li>Blue Cross Blue Shield (all plans)</li>
+                            <li>Aetna</li>
+                            <li>Cigna</li>
+                            <li>UnitedHealthcare / UMR</li>
+                            <li>Medicare</li>
+                        </ul>
+                        <p>We'll verify your benefits before your first session and let you know your expected copay or coinsurance. If we're not in-network with your insurance, we can provide a "superbill" for you to submit for out-of-network reimbursement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>Is therapy confidential?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Yes, absolutely.</strong> Everything you share in therapy is confidential and protected by HIPAA privacy laws.</p>
+                        <p>There are only a few rare exceptions where I'm legally required to break confidentiality:</p>
+                        <ul>
+                            <li>If you're in imminent danger of harming yourself or someone else</li>
+                            <li>If there's suspected abuse or neglect of a child, elderly person, or dependent adult</li>
+                            <li>If records are subpoenaed by a court (very rare)</li>
+                        </ul>
+                        <p>Otherwise, what you share stays between us. I won't contact your employer, family, or anyone else without your written permission.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>How long does therapy take?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>It varies based on your goals and needs:</p>
+                        <ul>
+                            <li><strong>Short-term (8-12 sessions):</strong> Focused work on a specific issue like learning anxiety management skills or navigating a life transition</li>
+                            <li><strong>Medium-term (3-6 months):</strong> Working through depression, processing a traumatic event, or making significant behavioral changes</li>
+                            <li><strong>Long-term (6+ months):</strong> Deeper personality changes, complex trauma, or ongoing support for chronic conditions</li>
+                        </ul>
+                        <p>We'll discuss your goals regularly and adjust as needed. You're in control of how long you stay in therapy.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>What's the difference between in-person and online therapy?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The quality and effectiveness are the same - the only difference is location:</p>
+                        <p><strong>In-Person Therapy:</strong></p>
+                        <ul>
+                            <li>Meet at our office location</li>
+                            <li>Some people prefer the dedicated space</li>
+                            <li>Best if you don't have a private space at home</li>
+                        </ul>
+                        <p><strong>Online Therapy (Telehealth):</strong></p>
+                        <ul>
+                            <li>Connect via secure video from home, office, or anywhere private</li>
+                            <li>No commute - saves time</li>
+                            <li>Greater scheduling flexibility</li>
+                            <li>Equally effective for most issues</li>
+                        </ul>
+                        <p>You can also switch between formats or use a combination of both.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>How often will we meet?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most clients start with weekly sessions (once per week). This provides consistency and momentum for making progress.</p>
+                        <p>As you improve, we might move to bi-weekly (every other week) or monthly sessions for maintenance.</p>
+                        <p>In some cases, we might recommend twice-weekly sessions initially if you're in crisis or doing intensive work.</p>
+                        <p>Ultimately, frequency is flexible and based on your needs, goals, and schedule.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>What if I need to cancel or reschedule?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Life happens! Just give at least 24 hours notice and you can reschedule without charge.</p>
+                        <p>Cancellations or no-shows with less than 24 hours notice may be charged the full session fee (insurance doesn't cover this).</p>
+                        <p>You can reschedule by phone, email, or through the online portal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>Do you prescribe medication?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>As a Licensed Clinical Social Worker (LCSW), I don't prescribe medication - only psychiatrists and some nurse practitioners can prescribe.</p>
+                        <p>However, I can refer you to trusted psychiatrists if medication might be helpful alongside therapy. Many of my clients use a combination of therapy and medication managed by their psychiatrist or primary care doctor.</p>
+                        <p>I'm happy to collaborate with your prescriber to coordinate care.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item-detailed">
+                    <div class="faq-question">
+                        <span>How do I know if you're the right therapist for me?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Great question! The therapist-client fit is one of the most important factors in therapy success.</p>
+                        <p>Here's how to know if we're a good match:</p>
+                        <ul>
+                            <li><strong>Schedule a free consultation:</strong> We'll talk for 15 minutes to discuss your needs and see if my approach feels right</li>
+                            <li><strong>Try a session:</strong> You'll get a better feel after our first full session together</li>
+                            <li><strong>Trust your gut:</strong> You should feel heard, respected, and comfortable (even if discussing hard topics)</li>
+                        </ul>
+                        <p>If after 2-3 sessions it doesn't feel like a good fit, that's okay! I can help you find a better match.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: var(--spacing-xl);">
+                <p style="font-size: 1.1rem; color: var(--text-gray); margin-bottom: var(--spacing-md);">
+                    Still have questions?
+                </p>
+                <a href="#contact-form" class="cta-button primary">Schedule Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lennox Fields</h3>
+                    <p>Clinical Mental Health Services</p>
+                    <p class="credentials">Licensed Clinical Social Worker (LCSW)</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: <a href="tel:555-123-4567">(555) 123-4567</a></p>
+                    <p>Email: <a href="mailto:info@lennoxfields.com">info@lennoxfields.com</a></p>
+                    <p>Hours: Mon-Fri 9am-7pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="privacy.html#hipaa">HIPAA Notice</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lennox Fields Clinical Mental Health Services. All rights reserved.</p>
+                <p class="disclaimer">This website does not provide crisis services. If you are in crisis, call 988 (Suicide & Crisis Lifeline) or go to your nearest emergency room.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // FAQ Accordion functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const answer = this.nextElementSibling;
+                const icon = this.querySelector('span:last-child');
+
+                // Toggle display
+                if (answer.style.display === 'block') {
+                    answer.style.display = 'none';
+                    icon.textContent = '+';
+                } else {
+                    answer.style.display = 'block';
+                    icon.textContent = '−';
+                }
+            });
+        });
+
+        // Initially hide all answers
+        document.querySelectorAll('.faq-answer').forEach(answer => {
+            answer.style.display = 'none';
+        });
+    </script>
+</body>
+</html>

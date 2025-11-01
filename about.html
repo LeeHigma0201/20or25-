@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet Lennox Fields - Licensed Clinical Social Worker providing compassionate, evidence-based mental health care.">
+    <title>About - Lennox Fields LCSW</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-green) 100%);
+            color: var(--white);
+            text-align: center;
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .about-hero h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .about-intro {
+            background: var(--white);
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: var(--spacing-xl);
+            align-items: start;
+        }
+
+        .therapist-photo {
+            background: var(--sage-green);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-lg);
+            text-align: center;
+            position: sticky;
+            top: 100px;
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            aspect-ratio: 3/4;
+            background: var(--medium-gray);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .credentials-box {
+            background: var(--white);
+            padding: var(--spacing-md);
+            border-radius: var(--radius-md);
+            margin-top: var(--spacing-md);
+        }
+
+        .credentials-box h3 {
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .credentials-box ul {
+            list-style: none;
+            font-size: 0.95rem;
+        }
+
+        .credentials-box li {
+            padding: var(--spacing-xs) 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .credentials-box li:last-child {
+            border-bottom: none;
+        }
+
+        .about-text h2 {
+            color: var(--primary-blue);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .about-text h3 {
+            color: var(--text-dark);
+            margin-top: var(--spacing-lg);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .approach-section,
+        .specializations-section,
+        .philosophy-section {
+            background: var(--light-gray);
+            padding: var(--spacing-xxl) 0;
+        }
+
+        .approach-section:nth-child(even) {
+            background: var(--white);
+        }
+
+        .specializations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .specialization-card {
+            background: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: var(--radius-lg);
+            border-left: 4px solid var(--primary-blue);
+        }
+
+        .values-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .value-item {
+            background: var(--white);
+            padding: var(--spacing-md);
+            border-radius: var(--radius-md);
+            text-align: center;
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .therapist-photo {
+                position: static;
+            }
+
+            .about-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Lennox Fields</h1>
+                    <p class="tagline">Clinical Mental Health Services</p>
+                </div>
+                <nav class="main-nav">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html" class="active">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html" class="cta-button-small">Schedule Free Consultation</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>About Lennox Fields</h1>
+            <p>Helping you find clarity, healing, and growth</p>
+        </div>
+    </section>
+
+    <!-- About Introduction -->
+    <section class="about-intro">
+        <div class="container">
+            <div class="about-content">
+                <div class="therapist-photo">
+                    <div class="photo-placeholder">
+                        👤
+                    </div>
+                    <div class="credentials-box">
+                        <h3>Credentials</h3>
+                        <ul>
+                            <li><strong>LCSW</strong> - Licensed Clinical Social Worker</li>
+                            <li><strong>MSW</strong> - Master of Social Work</li>
+                            <li><strong>EMDR</strong> Certified</li>
+                            <li><strong>CBT</strong> Trained</li>
+                            <li>10+ Years Experience</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>Welcome</h2>
+                    <p>Thank you for taking the time to learn more about me and my practice. I believe that finding the right therapist is one of the most important factors in successful therapy, and I'm glad you're here.</p>
+
+                    <p>I became a therapist because I've witnessed firsthand the transformative power of compassionate, evidence-based mental health care. Whether someone is struggling with anxiety, depression, trauma, or navigating major life transitions, I believe everyone deserves support, understanding, and practical tools to move toward healing.</p>
+
+                    <h3>My Background</h3>
+                    <p>I hold a Master's degree in Social Work and am a Licensed Clinical Social Worker (LCSW) with over 10 years of experience in mental health. I've worked in diverse settings including community mental health, private practice, and crisis intervention, which has given me a well-rounded perspective on the challenges people face.</p>
+
+                    <p>I'm trained in several evidence-based therapeutic approaches, including Cognitive Behavioral Therapy (CBT), Eye Movement Desensitization and Reprocessing (EMDR) for trauma, and mindfulness-based interventions. I continually pursue professional development to ensure I'm providing the most effective, current treatment.</p>
+
+                    <h3>My Approach to Therapy</h3>
+                    <p>I believe therapy should be collaborative, not prescriptive. You are the expert on your own life - my role is to provide guidance, support, and evidence-based tools while honoring your unique experiences and goals.</p>
+
+                    <p>My therapeutic style is warm, direct, and practical. I'll ask thoughtful questions, provide honest feedback, and work with you to develop concrete strategies for the challenges you're facing. While I take therapy seriously, I also believe in the importance of authenticity and even appropriate humor in building a strong therapeutic relationship.</p>
+
+                    <h3>Who I Work With</h3>
+                    <p>I work with adults of all backgrounds who are experiencing:</p>
+                    <ul>
+                        <li>Anxiety disorders (generalized anxiety, panic, social anxiety, OCD)</li>
+                        <li>Depression and mood disorders</li>
+                        <li>Trauma and PTSD</li>
+                        <li>Relationship challenges</li>
+                        <li>Life transitions and identity exploration</li>
+                        <li>Grief and loss</li>
+                        <li>Stress management and burnout</li>
+                    </ul>
+
+                    <p>I'm particularly passionate about working with individuals who have experienced trauma and those navigating major life changes. I also welcome LGBTQ+ clients and am committed to providing affirming, culturally sensitive care.</p>
+
+                    <h3>Outside the Office</h3>
+                    <p>I believe in practicing what I preach when it comes to self-care and work-life balance. Outside of my clinical work, I enjoy hiking, reading, cooking, and spending time with family and friends. I find that staying grounded in my own life helps me be a better, more present therapist for my clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations -->
+    <section class="specializations-section">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary-blue); margin-bottom: var(--spacing-xl);">Areas of Specialization</h2>
+            <div class="specializations-grid">
+                <div class="specialization-card">
+                    <h3>Anxiety Disorders</h3>
+                    <p>Specialized training in CBT and exposure therapy for anxiety, panic, OCD, and phobias. Focus on practical skills and lasting change.</p>
+                </div>
+                <div class="specialization-card">
+                    <h3>Trauma & PTSD</h3>
+                    <p>EMDR certified with extensive experience in trauma-informed care. Gentle, evidence-based approach to processing difficult experiences.</p>
+                </div>
+                <div class="specialization-card">
+                    <h3>Depression</h3>
+                    <p>Compassionate treatment using CBT and behavioral activation. Focus on understanding root causes and building sustainable wellness.</p>
+                </div>
+                <div class="specialization-card">
+                    <h3>Life Transitions</h3>
+                    <p>Support for navigating career changes, relationship transitions, identity exploration, and other major life shifts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy & Values -->
+    <section class="philosophy-section">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary-blue); margin-bottom: var(--spacing-md);">My Values</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto var(--spacing-xl);">These core values guide my work and shape the therapeutic environment I create:</p>
+
+            <div class="values-list">
+                <div class="value-item">
+                    <div class="value-icon">🤝</div>
+                    <h3>Collaboration</h3>
+                    <p>You're the expert on your life. We work together as partners.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">💙</div>
+                    <h3>Compassion</h3>
+                    <p>Non-judgmental, empathetic support in a safe space.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">📊</div>
+                    <h3>Evidence-Based</h3>
+                    <p>Using treatments proven to work by scientific research.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">✨</div>
+                    <h3>Authenticity</h3>
+                    <p>Being real, honest, and genuine in our work together.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🌈</div>
+                    <h3>Inclusivity</h3>
+                    <p>Affirming care for people of all backgrounds and identities.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🎯</div>
+                    <h3>Practical Focus</h3>
+                    <p>Real strategies for real problems. Results that last.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2>Let's Work Together</h2>
+                <p>If my approach resonates with you, I'd be honored to support your journey.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="cta-button primary large">Schedule Free Consultation</a>
+                    <a href="tel:555-123-4567" class="cta-button secondary large">Call: (555) 123-4567</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Lennox Fields</h3>
+                    <p>Clinical Mental Health Services</p>
+                    <p class="credentials">Licensed Clinical Social Worker (LCSW)</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Phone: <a href="tel:555-123-4567">(555) 123-4567</a></p>
+                    <p>Email: <a href="mailto:info@lennoxfields.com">info@lennoxfields.com</a></p>
+                    <p>Hours: Mon-Fri 9am-7pm</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="privacy.html#hipaa">HIPAA Notice</a></li>
+                        <li><a href="contact.html#faq">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lennox Fields Clinical Mental Health Services. All rights reserved.</p>
+                <p class="disclaimer">This website does not provide crisis services. If you are in crisis, call 988 (Suicide & Crisis Lifeline) or go to your nearest emergency room.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
